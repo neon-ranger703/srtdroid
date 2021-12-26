@@ -19,7 +19,6 @@ public:
     JavaVM *vm;
     jobject callingSocket;
     jclass sockAddrClazz;
-    jclass errorTypeClazz;
 
 
     /**
